@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deb Craft - Da vida a tus ideas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">DEB CRAFT</div>
+        <div class="nav-links">
+            <a href="#crear">Crear</a>
+            <a href="#jugar">Jugar</a>
+            <a href="#comunidad">Comunidad</a>
+            <a href="#demo">Probar</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>DEB CRAFT</h1>
+            <p>El espacio donde tus ideas se convierten en videojuegos.<br>
+               Crea • Juega • Comparte</p>
+            <div>
+                <a href="#crear" class="btn btn-primary">EMPEZAR A CREAR</a>
+                <a href="#demo" class="btn btn-secondary">VER DEMO</a>
+            </div>
+            <p style="margin-top: 3rem; font-size: 1.1rem; opacity: 0.8;">
+                La diversión y la creatividad nunca terminan ✨
+            </p>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section id="crear">
+        <h2>¿Qué puedes hacer en Deb Craft?</h2>
+        <div class="features">
+            <div class="feature-card">
+                <h3>🎮 Editor Visual</h3>
+                <p>Arrastra y suelta bloques, personajes, niveles y mecánicas sin necesidad de código (o usa nuestro editor de código si quieres más control).</p>
+            </div>
+            <div class="feature-card">
+                <h3>🌌 Mundos Infinitos</h3>
+                <p>Crea plataformas, RPGs, shooters, puzzles, endless runners... ¡Lo que tu imaginación te permita!</p>
+            </div>
+            <div class="feature-card">
+                <h3>👥 Multijugador Fácil</h3>
+                <p>Comparte tus juegos con un enlace y juega con amigos en tiempo real.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🎨 Estilo Libre</h3>
+                <p>Pixel art, 3D, retro, cyberpunk, anime... Cambia el estilo visual con un clic.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo Interactivo -->
+    <section id="demo" style="background: rgba(0,0,0,0.4);">
+        <h2>Prueba un mini-juego ahora mismo</h2>
+        <div id="demo-game">
+            <h3>🐱 Salta con el Gato Deb</h3>
+            <canvas id="gameCanvas" width="600" height="300"></canvas>
+            <p style="margin-top: 1rem;">Usa las flechas ← → o las teclas A/D para moverte<br><strong>¡Espacio para saltar!</strong></p>
+        </div>
+    </section>
+
+    <!-- Juegos de ejemplo -->
+    <section id="jugar">
+        <h2>Juegos creados por la comunidad</h2>
+        <div class="games-grid">
+            <div class="game-card">
+                <img src="https://picsum.photos/400/200?random=2" alt="Space Explorer">
+                <div class="game-overlay">
+                    <h4>Space Explorer</h4>
+                    <p>por PixelWizard87</p>
+                </div>
+            </div>
+            <div class="game-card">
+                <img src="https://picsum.photos/400/200?random=3" alt="Knight Quest">
+                <div class="game-overlay">
+                    <h4>Knight Quest</h4>
+                    <p>por DragonSlayerMX</p>
+                </div>
+            </div>
+            <div class="game-card">
+                <img src="https://picsum.photos/400/200?random=4" alt="Neon Runner">
+                <div class="game-overlay">
+                    <h4>Neon Runner</h4>
+                    <p>por CyberCesar</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comunidad -->
+    <section id="comunidad" style="background: rgba(0,0,0,0.4);">
+        <h2>Únete a la comunidad</h2>
+        <p style="text-align: center; font-size: 1.4rem; max-width: 700px; margin: 0 auto 3rem;">
+            Comparte tus creaciones, colabora con otros creadores y participa en desafíos semanales.
+        </p>
+        <div style="text-align: center;">
+            <a href="#" class="btn btn-primary" style="font-size: 1.5rem; padding: 1.2rem 3rem;">Unirme a Discord</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Deb Craft - Hecho con ❤️ y mucha creatividad</p>
+        <p>Versión demo - ¡En Visual Studio Code puedes expandirlo todo lo que quieras!</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
